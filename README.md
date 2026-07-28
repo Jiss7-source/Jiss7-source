@@ -101,7 +101,7 @@ I'm a **Computer Science & Business Systems** student who sits at the intersecti
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-[![View Repo](https://img.shields.io/badge/View_Repo_%E2%86%92-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/Jiss7/quishy)
+[![View Repo](https://img.shields.io/badge/View_Repo_%E2%86%92-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/mamboo108/qr-phishing-detection)
 
 </td>
     <td valign="top" width="50%">
