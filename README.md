@@ -145,7 +145,7 @@ I'm a **Computer Science & Business Systems** student who sits at the intersecti
 ![Groq](https://img.shields.io/badge/Groq_%2F_Llama_3.2_Vision-F55036?style=flat-square&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-[![View Repo](https://img.shields.io/badge/View_Repo_%E2%86%92-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/Jiss7/verifye)
+[![View Repo](https://img.shields.io/badge/View_Repo_%E2%86%92-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/Jiss7-source/Verifeye.git)
 
 </td>
     <td valign="top" width="50%">
