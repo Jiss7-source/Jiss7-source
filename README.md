@@ -122,7 +122,7 @@ I'm a **Computer Science & Business Systems** student who sits at the intersecti
 ![Hugging Face](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-[![View Repo](https://img.shields.io/badge/View_Repo_%E2%86%92-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/Jiss7/revu)
+[![View Repo](https://img.shields.io/badge/View_Repo_%E2%86%92-7aa2f7?style=flat-square&logo=github&logoColor=white)](https://github.com/mamboo108/company_analyzer2.git)
 
 </td>
   </tr>
